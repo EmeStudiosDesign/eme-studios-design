@@ -1,0 +1,27 @@
+EME STUDIOS DESIGN — SITE INICIAL
+
+COMO USAR
+1. Extraia o ZIP.
+2. Abra index.html no navegador para testar.
+3. Para ativar o envio de pedidos, abra index.html em um editor de texto.
+4. Procure: const WHATSAPP_NUMBER = "55DDNUMEROAQUI";
+5. Troque o texto pelo número comercial real, com código do Brasil + DDD + número, somente dígitos.
+   Exemplo de formato: 5591999999999 (não use este número fictício).
+6. Salve e teste o botão de WhatsApp.
+
+FUNCIONALIDADES
+- Página inicial responsiva.
+- Catálogo com valores de referência.
+- Portfólio demonstrativo.
+- Seleção de serviços e quantidades.
+- Estimativa automática.
+- Formulário de pedido e orçamento personalizado.
+- Geração de mensagem pronta para WhatsApp.
+
+IMPORTANTE
+- É um site estático. Não há banco de dados, login ou painel administrativo.
+- O pedido é enviado pelo WhatsApp após o cliente revisar e enviar a mensagem.
+- O número do WhatsApp precisa ser configurado antes de divulgar.
+- Revise os preços, escopo e prazos. São valores iniciais editáveis, não uma tabela obrigatória.
+- Os exemplos do portfólio são demonstrativos. Não apresente ofertas fictícias como campanhas reais.
+- Para publicar na internet, envie os arquivos para uma hospedagem estática (por exemplo, GitHub Pages ou Netlify). O ZIP não está publicado ainda.
